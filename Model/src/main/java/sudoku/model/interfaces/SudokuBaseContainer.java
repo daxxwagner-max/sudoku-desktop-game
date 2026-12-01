@@ -9,7 +9,7 @@ import sudoku.model.models.SudokuField;
 import java.io.Serializable;
 
 public class SudokuBaseContainer implements Verifiable, Serializable, Cloneable {
-    private SudokuField[] fields;
+    protected SudokuField[] fields;      // Made fields protected so child objects can access it
 
     public SudokuBaseContainer() {
         fields = new SudokuField[SudokuBoard.BOARD_SIZE];

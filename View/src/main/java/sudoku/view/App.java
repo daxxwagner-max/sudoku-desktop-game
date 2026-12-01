@@ -33,9 +33,9 @@ public class App extends Application {
         Parent root = loader.load();
 
         primaryStage.setScene(new Scene(root));
-        primaryStage.setTitle("Sudoku Game");
-        primaryStage.show();
-        primaryStage.getIcons().add(icon);
+        primaryStage.setTitle("Daxx's Game of Utter Madness");  // I MIXED THEM UP, I MIXED UP THE NAME HAHAHAHAHAHHAHA
+        primaryStage.show();                                    // JUST TRY AND STOP ME!!!
+        primaryStage.getIcons().add(icon);                      // Yes I know this is the application title and not a UI element
     }
 
     static void setScene(Parent newRoot) {

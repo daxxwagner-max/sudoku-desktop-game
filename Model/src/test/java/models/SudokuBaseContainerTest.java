@@ -4,6 +4,7 @@ import static org.junit.jupiter.api.Assertions.*;
 
 import org.junit.jupiter.api.Test;
 
+import sudoku.model.models.SudokuColumn;
 import sudoku.model.models.SudokuField;
 import sudoku.model.models.SudokuRow;
 
@@ -78,6 +79,22 @@ public class SudokuBaseContainerTest {
         assertFalse(row1.equals(row2));
         assertNotEquals(row1.hashCode(), row2.hashCode());
     }
+
+    // ---------- NEW TEST ----------- //
+
+    @Test 
+    void testEquals_SameColumnFields()
+    {
+        SudokuColumn column1 = new SudokuColumn();
+
+        column1.getFields()[2].setValue(2);
+
+        SudokuColumn column2 = new SudokuColumn(column1.getFields());
+
+        assertTrue(column1.hashCode() == column2.hashCode());
+    }
+
+    // ---------- NEW TEST ----------- //
 
     @Test
     void testHashCode_SameFields() {
